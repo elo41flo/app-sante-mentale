@@ -47,5 +47,5 @@ Cette application est un outil complet de **suivi de santé**, conçu pour aider
 
 1. **Cloner le projet** :
    ```bash
-   git clone [URL_DU_DEPOT]
+   git clone [https://github.com/elo41flo/app-sante-mentale.git]
    ```
